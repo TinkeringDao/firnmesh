@@ -96,4 +96,4 @@ Passive and interconnect components used in bench testing:
 ## License & Legal
 
 Licensed under the [MIT License](LICENSE). Independent, non-commercial open-source project; product names identify compatible target hardware only.
-Operators are solely responsible for local RF spectrum compliance (such as EU `869.400–869.650 MHz` SRD sub-band `g3` duty-cycle and ERP limits) and lithium-ion safety (see [`LEGAL.md`](LEGAL.md) and [`SECURITY.md`](SECURITY.md)).
+Operators are solely responsible for local RF spectrum compliance (such as EU `869.400–869.650 MHz` SRD sub-band `g3` duty-cycle and ERP limits) and lithium-ion safety (see [`LEGAL.md`](LEGAL.md) and [`SECURITY.md`](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md)).
